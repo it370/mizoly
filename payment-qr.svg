@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-label="Placeholder QR code for Marketly UPI payments">
+  <rect width="360" height="360" fill="#fffdf9"/>
+  <g fill="#173b32">
+    <path d="M24 24h96v96H24zm16 16v64h64V40zM56 56h32v32H56zM240 24h96v96h-96zm16 16v64h64V40zM272 56h32v32h-32zM24 240h96v96H24zm16 16v64h64v-64zM56 272h32v32H56z"/>
+    <path d="M144 24h16v16h-16zm32 0h16v32h-16zm32 0h16v16h-16zm-64 32h16v16h-16zm32 0h32v16h-32zm48 16h16v16h-16zm-64 16h16v32h-16zm32 0h16v16h-16zm32 16h32v16h-32zm-80 48h16v16h-16zm32 0h32v16h-32zm48 0h16v32h-16zm32 0h16v16h-16zm48 0h16v32h-16zm-176 32h16v32h-16zm32 0h16v16h-16zm32 0h32v16h-32zm64 0h16v32h-16zm32 0h32v16h-32zm-144 32h32v16h-32zm48 0h16v32h-16zm32 0h16v16h-16zm32 0h32v32h-32zm48 0h16v16h-16zm48 0h16v32h-16zm-176 48h16v16h-16zm32 0h16v32h-16zm32 0h32v16h-32zm48 0h16v16h-16zm32 0h32v16h-32zm48 0h16v16h-16zm-176 32h32v16h-32zm48 0h16v16h-16zm32 0h16v16h-16zm32 0h32v16h-32zm48 0h16v16h-16z"/>
+  </g>
+  <text x="180" y="350" fill="#ef6b52" font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">PLACEHOLDER — REPLACE WITH YOUR UPI QR</text>
+</svg>

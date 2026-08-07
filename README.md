@@ -17,5 +17,10 @@ Upload `index.html`, `styles.css`, and `app.js` to any static host (Cloudflare P
 - “Contact seller” listings with a seller-contact handoff placeholder
 - Saved listings persisted in the browser
 - Seller listing-draft form
+- Payment-first checkout with a downloadable QR placeholder and manual follow-up
 
 The data is currently held in `app.js`; replacing that array with an API is the natural next integration step.
+
+## Before accepting payments
+
+Replace `payment-qr.svg` and the displayed UPI ID in `index.html` with the business’s real payment details. The checkout intentionally does not verify payments; it only collects the buyer’s acknowledgement before staff manually confirm or cancel the order.
