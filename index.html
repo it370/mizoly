@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173b32" />
+    <meta name="description" content="Marketly is a local products and services marketplace." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Marketly — Find it nearby</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Marketly home"><span class="brand-mark">m</span>marketly</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#explore">Explore</a><a href="#how-it-works">How it works</a><a href="#sell">Start selling</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="savedButton" aria-label="View saved items">♡<span class="badge hidden" id="savedCount">0</span></button>
+        <button class="cart-button" id="cartButton" aria-label="View cart">Bag <span id="cartCount">0</span></button>
+        <button class="avatar" aria-label="Account">NK</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A better local marketplace</p>
+          <h1>Good things are<br /><em>closer</em> than you think.</h1>
+          <p class="hero-text">Browse unique finds, useful services, and trusted local sellers — all in one easy place.</p>
+          <form class="search-bar" id="searchForm">
+            <span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="What are you looking for?" aria-label="Search listings" /><button type="submit">Search</button>
+          </form>
+          <div class="popular"><span>Popular:</span><button data-search="Furniture">Furniture</button><button data-search="Handmade">Handmade</button><button data-search="Services">Services</button></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative product collage">
+          <div class="hero-dots"></div>
+          <div class="hero-card hero-card-main"><span class="tag">Featured find</span><div class="arch art-chair">⌁</div><div><strong>Woven lounge chair</strong><small>₹8,900 · Studio Luma</small></div></div>
+          <div class="hero-card hero-card-small"><div class="mini-art">✿</div><strong>Made nearby</strong><small>Discover local talent</small></div>
+          <div class="hero-sticker">✦<br /><span>one of a kind</span></div>
+        </div>
+      </section>
+
+      <section class="category-section" aria-label="Browse categories">
+        <button class="category active" data-category="All"><span class="category-icon">✦</span>Everything</button>
+        <button class="category" data-category="Home"><span class="category-icon">⌂</span>Home & living</button>
+        <button class="category" data-category="Fashion"><span class="category-icon">♧</span>Fashion</button>
+        <button class="category" data-category="Gifts"><span class="category-icon">♡</span>Gifts</button>
+        <button class="category" data-category="Services"><span class="category-icon">☼</span>Services</button>
+        <button class="category" data-category="Food"><span class="category-icon">◒</span>Food & drink</button>
+      </section>
+
+      <section class="listing-section" id="explore">
+        <div class="section-heading"><div><p class="eyebrow">Freshly listed</p><h2>Worth a closer look</h2></div><button class="text-button" id="viewAll">View all listings <span>→</span></button></div>
+        <div class="filters"><button class="filter selected" data-filter="All">All listings</button><button class="filter" data-filter="Order">Buy online</button><button class="filter" data-filter="Contact">Contact seller</button><button class="filter" data-filter="Featured">Featured</button><button class="filter location">⌖ Near me</button></div>
+        <div class="product-grid" id="productGrid"></div>
+        <p id="emptyState" class="empty-state hidden">No listings match that just yet. Try another search.</p>
+      </section>
+
+      <section class="seller-banner" id="sell"><div class="seller-pattern">✦</div><div><p class="eyebrow">Have something worth sharing?</p><h2>Your next customer<br />might be nearby.</h2></div><p>Set up a clean listing in minutes. Sell directly, or let people get in touch in the way that works for you.</p><button class="light-button" id="listItem">List an item <span>→</span></button></section>
+
+      <section class="how-section" id="how-it-works"><p class="eyebrow">Simple by design</p><h2>However you sell, we make it easy.</h2><div class="steps"><article><span>01</span><h3>Discover</h3><p>Find great local products and services from people you can connect with.</p></article><article><span>02</span><h3>Choose your way</h3><p>Buy securely online, or message the seller directly — the choice is yours.</p></article><article><span>03</span><h3>Enjoy the find</h3><p>Pick it up, get it delivered, or arrange a service when it suits you.</p></article></div></section>
+    </main>
+
+    <footer><a class="brand" href="#top"><span class="brand-mark">m</span>marketly</a><p>Thoughtful local commerce, made simple.</p><span>© 2026 Marketly</span></footer>
+
+    <aside class="side-panel" id="cartPanel" aria-label="Shopping cart" aria-hidden="true"><div class="panel-header"><h2>Your bag</h2><button class="close-button" data-close="cartPanel" aria-label="Close cart">×</button></div><div id="cartItems" class="panel-items"></div><div class="cart-footer" id="cartFooter"><div><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button class="checkout" id="checkoutButton">Continue to checkout</button><small>Orders are confirmed with each seller.</small></div></aside>
+    <aside class="side-panel" id="savedPanel" aria-label="Saved listings" aria-hidden="true"><div class="panel-header"><h2>Saved finds</h2><button class="close-button" data-close="savedPanel" aria-label="Close saved items">×</button></div><div id="savedItems" class="panel-items"></div></aside>
+    <div class="overlay" id="overlay"></div>
+
+    <dialog id="sellerDialog"><button class="dialog-close" data-close-dialog aria-label="Close">×</button><p class="eyebrow">Start selling</p><h2>Tell us about your listing.</h2><form id="listingForm"><label>What are you offering?<input required placeholder="e.g. Hand-thrown mugs" /></label><label>How should buyers connect?<select><option>Buy online</option><option>WhatsApp me</option><option>Call me</option><option>Send an email</option><option>Visit my Instagram</option></select></label><button class="checkout" type="submit">Create draft listing</button></form></dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
